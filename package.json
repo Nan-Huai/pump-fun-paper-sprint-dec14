@@ -1,0 +1,1 @@
+{"engines":{"node":">=22.18"},"license":"MIT","name":"pump-fun-paper-sprint-dec14","private":true,"scripts":{"start":"node main.ts"},"type":"module"}
